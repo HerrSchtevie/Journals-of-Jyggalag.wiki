@@ -21,3 +21,4 @@
 # 🏛️ Community
 - [Discord](https://discord.gg/scrollsofschtevie)
 - [Ko-fi Support](https://ko-fi.com/herrschtevie)
+- [Nexus Author Page](https://next.nexusmods.com/profile/HerrSchtevie)
