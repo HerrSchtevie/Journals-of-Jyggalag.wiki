@@ -9,6 +9,8 @@ Each modlist has its own tailored installation guide, overview, and support reso
 ## 📘 Journals of Jyggalag (JOJ)
 > *"Let Order guide your path."*
 
+https://raw.githubusercontent.com/HerrSchtevie/Journals-of-Jyggalag/refs/heads/main/JOJ_dark_fantasy_splash.png
+
 - [🧠 JOJ Overview](Journals-of-Jyggalag-Overview)  
   High-level intro to the list, its themes, audience, and structure.
 
