@@ -55,6 +55,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 ---
 
 ## 🏛️ Community
+> *Get help, give feedback, or simply bask in divine Discord degeneracy.*
 
 - [Join the Discord](https://discord.gg/scrollsofschtevie)
 - [Support on Ko-fi](https://ko-fi.com/herrschtevie)
