@@ -8,7 +8,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ## 🧠 Journals of Jyggalag (JOJ)
 
-- 📘 [JOJ Overview](Journals-of-Jyggalag)  
+- 📘 [JOJ Overview](https://github.com/HerrSchtevie/Journals-of-Jyggalag/wiki/Journals-of-Jyggalag-Overview)  
   Features, lore, themes, and list goals.
 - 🛠️ [JOJ ReadMe](https://github.com/HerrSchtevie/Journals-of-Jyggalag/wiki/Journals-of-Jyygalag-(JOJ))  
   Step-by-step install instructions, setup tips, and dependencies.
