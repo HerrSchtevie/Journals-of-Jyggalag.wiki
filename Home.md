@@ -42,12 +42,15 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ## ⚔️ Tomes of Talos (TOT)
 
-- 📘 [TOT Overview](Tomes-of-Talos)  
-  A clean, performance-focused Skyrim experience.
-- 🛠️ [TOT Installation Guide](TOT-Install-Guide)  
-  Installation instructions and optimization for all builds.
-- 🧪 [TOT Troubleshooting](TOT-Troubleshooting)
-- 📝 [TOT Changelog](TOT-Changelog)
+- [📖 TOT Overview](Tomes-of-Talos-Overview)  
+  Introduction to the list, its themes, audience, and major features.
+
+- [📘 TOT ReadMe](Tomes-of-Talos-ReadMe)  
+  Full install guide, system requirements, and Wabbajack instructions.
+
+- [📝 TOT Changelog](Tomes-of-Talos-Changelog)  
+  Version history and update log for Tomes of Talos.
+
 
 ---
 
