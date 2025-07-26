@@ -6,9 +6,8 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ---
 
-## 🧠 Journals of Jyggalag (JOJ)
-
-# 📘 Journals of Jyggalag (JOJ)
+## 📘 Journals of Jyggalag (JOJ)
+> *"Let Order guide your path."*
 
 - [🧠 JOJ Overview](Journals-of-Jyggalag-Overview)  
   High-level intro to the list, its themes, audience, and structure.
@@ -41,6 +40,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 ---
 
 ## ⚔️ Tomes of Talos (TOT)
+> *"Strength in voice, strength in faith."*
 
 - [📖 TOT Overview](Tomes-of-Talos-Overview)  
   Introduction to the list, its themes, audience, and major features.
