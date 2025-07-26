@@ -8,13 +8,15 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ## 🧠 Journals of Jyggalag (JOJ)
 
-- 📘 [JOJ Overview](https://github.com/HerrSchtevie/Journals-of-Jyggalag/wiki/Journals-of-Jyggalag-Overview)  
-  Features, lore, themes, and list goals.
-- 🛠️ [JOJ ReadMe](https://github.com/HerrSchtevie/Journals-of-Jyggalag/wiki/Journals-of-Jyygalag-%E2%80%90-ReadMe)  
-  Step-by-step install instructions, setup tips, and dependencies.
-- 📌 [JOJ Customization Guide](JOJ-Customization)
-- 🧪 [JOJ Troubleshooting](JOJ-Troubleshooting)
-- 📝 [JOJ Changelog](JOJ-Changelog)
+- [🧠 JOJ Overview](Journals-of-Jyggalag-Overview)
+- [📘 JOJ ReadMe](Journals-of-Jyggalag-ReadMe)
+- [📝 JOJ Changelog](JOJ-Changelog)
+- [🎮 JOJ Controller Guide](JOJ-Controller-Guide)
+- [🧑‍🎨 JOJ EasyNPC Guide](JOJ-EasyNPC-Guide)
+- [🧪 JOJ Gameplay Guide](JOJ-Gameplay-Guide)
+- [🧑‍🤝‍🧑 JOJ Follower Guide](JOJ-Follower-Guide)
+- [⚖️ JOJ Rule 11 Guide](JOJ-Rule-11-Guide)
+- [🛠️ JOJ Tool Running Guide](JOJ-Tool-Guide)
 
 ---
 
