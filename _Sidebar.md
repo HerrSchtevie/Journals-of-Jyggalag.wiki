@@ -1,0 +1,22 @@
+# Home
+- [Scrolls of Schtevie](Home)
+
+# 📘 Journals of Jyggalag (JOJ)
+- [JOJ Overview](Journals-of-Jyggalag-Overview)
+- [JOJ ReadMe](Journals-of-Jyggalag-ReadMe)
+- [JOJ Changelog](changelog)
+- [JOJ Controller Guide](JOJ-Customization)
+- [JOJ Easy NPC Guide](JOJ-Troubleshooting)
+- [JOJ Gameplay Guide](JOJ-Changelog)
+- [JOJ Follower Guide](JOJ-Changelog)
+- [JOJ Rule 11 Guide](JOJ-Changelog)
+- [JOJ Tool Running Guide](JOJ-Changelog)
+
+
+# ⚔️ Tomes of Talos (TOT)
+- [JOJ Overview](Journals-of-Jyggalag-Overview)
+- [JOJ ReadMe](Journals-of-Jyggalag-ReadMe)
+
+# 🏛️ Community
+- [Discord](https://discord.gg/scrollsofschtevie)
+- [Ko-fi Support](https://ko-fi.com/herrschtevie)
