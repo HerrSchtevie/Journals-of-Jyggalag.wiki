@@ -8,15 +8,35 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ## 🧠 Journals of Jyggalag (JOJ)
 
-- [🧠 JOJ Overview](Journals-of-Jyggalag-Overview)
-- [📘 JOJ ReadMe](Journals-of-Jyggalag-ReadMe)
-- [📝 JOJ Changelog](JOJ-Changelog)
-- [🎮 JOJ Controller Guide](JOJ-Controller-Guide)
-- [🧑‍🎨 JOJ EasyNPC Guide](JOJ-EasyNPC-Guide)
-- [🧪 JOJ Gameplay Guide](JOJ-Gameplay-Guide)
-- [🧑‍🤝‍🧑 JOJ Follower Guide](JOJ-Follower-Guide)
-- [⚖️ JOJ Rule 11 Guide](JOJ-Rule-11-Guide)
-- [🛠️ JOJ Tool Running Guide](JOJ-Tool-Guide)
+# 📘 Journals of Jyggalag (JOJ)
+
+- [🧠 JOJ Overview](Journals-of-Jyggalag-Overview)  
+  High-level intro to the list, its themes, audience, and structure.
+
+- [📘 JOJ ReadMe](Journals-of-Jyggalag-ReadMe)  
+  Full install guide, requirements, and setup instructions via Wabbajack.
+
+- [📝 JOJ Changelog](JOJ-Changelog)  
+  Detailed record of all version updates, hotfixes, and patches.
+
+- [🎮 JOJ Controller Guide](JOJ-Controller-Guide)  
+  Step-by-step guide to enabling and customizing controller support.
+
+- [🧑‍🎨 JOJ EasyNPC Guide](JOJ-EasyNPC-Guide)  
+  Instructions for editing NPC appearances using EasyNPC and mugshots.
+
+- [🧪 JOJ Gameplay Guide](JOJ-Gameplay-Guide)  
+  Explains key gameplay systems, progression, mechanics, and builds.
+
+- [🧑‍🤝‍🧑 JOJ Follower Guide](JOJ-Follower-Guide)  
+  List of custom followers, where to find them, and compatibility notes.
+
+- [⚖️ JOJ Rule 11 Guide](JOJ-Rule-11-Guide)  
+  Modding the list? This outlines what's allowed, what breaks support, and how to do it cleanly.
+
+- [🛠️ JOJ Tool Running Guide](JOJ-Tool-Guide)  
+  Covers when and how to safely run DynDOLOD, TexGen, Synthesis, BodySlide, etc.
+
 
 ---
 
