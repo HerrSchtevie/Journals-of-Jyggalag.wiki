@@ -14,8 +14,8 @@
 
 
 # ⚔️ Tomes of Talos (TOT)
-- [JOJ Overview](Journals-of-Jyggalag-Overview)
-- [JOJ ReadMe](Journals-of-Jyggalag-ReadMe)
+- [TOT Overview](Journals-of-Jyggalag-Overview)
+- [TOT ReadMe](Journals-of-Jyggalag-ReadMe)
 
 # 🏛️ Community
 - [Discord](https://discord.gg/scrollsofschtevie)
