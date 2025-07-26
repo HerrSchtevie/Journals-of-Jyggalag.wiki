@@ -10,8 +10,8 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 - 📘 [JOJ Overview](Journals-of-Jyggalag)  
   Features, lore, themes, and list goals.
-- 🛠️ [JOJ Installation Guide](JOJ-Install-Guide)  
-  Step-by-step install instructions, setup tips, and known issues.
+- 🛠️ [JOJ ReadMe](https://github.com/HerrSchtevie/Journals-of-Jyggalag/wiki/Journals-of-Jyygalag-(JOJ))  
+  Step-by-step install instructions, setup tips, and dependencies.
 - 📌 [JOJ Customization Guide](JOJ-Customization)
 - 🧪 [JOJ Troubleshooting](JOJ-Troubleshooting)
 - 📝 [JOJ Changelog](JOJ-Changelog)
